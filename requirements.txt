@@ -1,0 +1,8 @@
+# Cliente oficial do Supabase para Python
+supabase==2.6.0
+
+# Para fazer requisições HTTP à Z-API
+requests==2.32.3
+
+# Para carregar variáveis de ambiente do arquivo .env
+python-dotenv==1.0.1
